@@ -1,0 +1,18 @@
+# Versions used to produce the published results.
+# PyStan 2.x (not 3.x) is required; it supports Python <= 3.8 and compiles
+# Stan models at runtime, so a C++ compiler must be on PATH.
+name: twostep
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pip
+  - pip:
+      - numpy==1.24.4
+      - pandas==1.5.3
+      - scipy==1.10.1
+      - matplotlib==3.7.3
+      - cython==3.0.11
+      - pystan==2.19.1.1
+      - nbformat==5.10.4
+      - ipykernel==6.29.5
