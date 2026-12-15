@@ -1,6 +1,6 @@
 # Two-step task in mice: reinforcement-learning strategies across training
 
-Analysis code for *[paper title]* ([authors], [journal], [year]).
+Analysis code for https://www.biorxiv.org/content/10.64898/2026.08.13.744631v1
 
 Six wild-type mice were trained on a two-step task through progressive stages
 (Early = 4.6, Intermediate = 4.7, Late = 4.8). We describe their behavior
