@@ -80,7 +80,6 @@ seed 123 + session index. Simulation 10,000 repeats, seed 21.
 | S2 Fig, S2-S5 Tables | `FigS2_Tables_S2-S5_session_fits.ipynb` | steps 1-3 |
 | Fig 4, Fig 5, S5 Fig | `Fig4_Fig5_FigS5_simulation.ipynb` | step 4 |
 | S4 Fig | `FigS4_recovery.ipynb` | steps 5-7 |
-
 | S6 Fig, S7 Fig | `ClosedLoop_Simulation_Regression.m` (MATLAB) | step 4 |
 
 Fig 2E (logistic regression of mouse behavior, MATLAB) is not part of this repository.
